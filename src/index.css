@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #c2baff 0%, #b0a7f7 52%, #9d94eb 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Nunito', sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-stroke-sm {
+  text-shadow:
+    -1.2px -1.2px 0 rgba(26, 18, 52, 0.72),
+    1.2px -1.2px 0 rgba(26, 18, 52, 0.72),
+    -1.2px 1.2px 0 rgba(26, 18, 52, 0.72),
+    1.2px 1.2px 0 rgba(26, 18, 52, 0.72),
+    0 2px 0 rgba(26, 18, 52, 0.55);
+}
+
+.text-stroke-bucket {
+  text-shadow:
+    -1.5px -1.5px 0 rgba(30, 20, 50, 0.78),
+    1.5px -1.5px 0 rgba(30, 20, 50, 0.78),
+    -1.5px 1.5px 0 rgba(30, 20, 50, 0.78),
+    1.5px 1.5px 0 rgba(30, 20, 50, 0.78),
+    0 2px 3px rgba(30, 20, 50, 0.45);
+}
+
+.text-stroke-sprite {
+  -webkit-text-stroke: 3.5px #1E132E;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 rgba(20, 12, 34, 0.75);
+}
+
+@keyframes dangerPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 18px 4px rgba(239, 68, 68, 0.75);
+  }
+}
+
+.animate-danger-pulse {
+  animation: dangerPulse 0.65s ease-in-out infinite;
+}
+
+@keyframes subtleShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-2.5px); }
+  40% { transform: translateX(2.5px); }
+  60% { transform: translateX(-2px); }
+  80% { transform: translateX(2px); }
+}
+
+.animate-danger-shake {
+  animation: subtleShake 0.38s ease-in-out infinite;
+}
+
+@keyframes bucketPopIn {
+  0% {
+    transform: translateY(28px) scale(0.9);
+    opacity: 0.8;
+  }
+  58% {
+    transform: translateY(-5px) scale(1.07);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-bucket-pop {
+  animation: bucketPopIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes bucketReceive {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+
+.animate-bucket-receive {
+  animation: bucketReceive 0.16s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}

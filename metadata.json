@@ -1,0 +1,6 @@
+{
+  "name": "Sand Flow Puzzle",
+  "description": "A tactile falling-sand color sorting puzzle game where you guide colored sand artwork through a funnel into matching buckets before the buffer tray overflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
